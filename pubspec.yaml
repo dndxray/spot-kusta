@@ -1,0 +1,53 @@
+name: spot_kusta_new
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+
+  # Camera
+  camera: ^0.11.4
+  image_picker: ^1.2.0
+
+  # AI
+  tflite_flutter: ^0.12.1
+  image: ^4.5.4
+
+  # Maps
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+  geolocator: ^13.0.4
+
+  # Routing
+  go_router: ^16.3.0
+
+  # UI
+  google_fonts: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/edukasi/
+    - assets/models/

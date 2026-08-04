@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460191888640",
+    "project_id": "spotkusta",
+    "storage_bucket": "spotkusta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460191888640:android:77ab4ff760ab8b97762fe5",
+        "android_client_info": {
+          "package_name": "com.example.spot_kusta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJl7HahWWDx2puXZruzrbrd6bgMC91wM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
